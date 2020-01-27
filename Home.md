@@ -298,12 +298,12 @@ Total: 1
     "type": "rendered"
   },
   "assignee": null,
-  "state": "new",
+  "state": "invalid",
   "version": null,
   "edited_on": null,
   "created_on": "2019-06-06T10:35:11.283643+00:00",
   "milestone": null,
-  "updated_on": "2019-06-06T10:35:11.283643+00:00",
+  "updated_on": "2020-01-27T21:32:38.684464+00:00",
   "type": "issue",
   "id": 1
 }
